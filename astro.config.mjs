@@ -40,12 +40,17 @@ export default defineConfig({
                 { label: "Home", link: "/" },
                 {
                     label: "Neodyland",
-                    items: [{ autogenerate: { directory: "guides" } }],
+                    items: [{ autogenerate: { directory: "neodyland" } }],
+                    collapsed: true,
+                },
+                {
+                    label: "News",
+                    items: [{ autogenerate: { directory: "news" } }],
                     collapsed: true,
                 },
                 {
                     label: "Neody Networks",
-                    items: [{ autogenerate: { directory: "reference" } }],
+                    items: [{ autogenerate: { directory: "neodynetworks" } }],
                     collapsed: true,
                 },
             ],
