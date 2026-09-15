@@ -1,17 +1,21 @@
 {
-  "name": "",
-  "type": "module",
-  "version": "0.0.1",
-  "scripts": {
-    "dev": "astro dev",
-    "start": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro"
-  },
-  "dependencies": {
-    "@astrojs/starlight": "^0.42.0",
-    "astro": "^7.2.10",
-    "sharp": "^0.35.3"
-  }
+    "name": "docs",
+    "version": "0.0.1",
+    "type": "module",
+    "scripts": {
+        "dev": "astro dev",
+        "start": "astro dev",
+        "build": "astro build",
+        "preview": "astro preview",
+        "astro": "astro",
+        "format": "oxfmt"
+    },
+    "dependencies": {
+        "@astrojs/starlight": "^0.42.0",
+        "astro": "^7.3.2",
+        "sharp": "^0.35.4"
+    },
+    "devDependencies": {
+        "oxfmt": "^0.67.0"
+    }
 }
