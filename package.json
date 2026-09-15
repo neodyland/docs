@@ -4,11 +4,11 @@
     "type": "module",
     "scripts": {
         "dev": "astro dev",
-        "start": "astro dev",
         "build": "astro build",
         "preview": "astro preview",
         "astro": "astro",
-        "format": "oxfmt"
+        "format": "oxfmt",
+        "start": "serve ./dist"
     },
     "dependencies": {
         "@astrojs/starlight": "^0.42.0",
@@ -16,6 +16,7 @@
         "sharp": "^0.35.4"
     },
     "devDependencies": {
-        "oxfmt": "^0.67.0"
+        "oxfmt": "^0.67.0",
+        "serve": "^14.2.6"
     }
 }
