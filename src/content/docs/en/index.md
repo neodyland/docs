@@ -1,6 +1,6 @@
 ---
 title: Home
-description: Neodylandのドキュメントサイトです。
+description: This is the docs site for Neodyland services.
 ---
 
-Neodylandのドキュメントサイトへようこそ！
+Welcome to the Neodyland Docs!
