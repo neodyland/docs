@@ -1,84 +1,84 @@
 ---
-title: Neodyland 基本利用規約
+title: Neodyland Basic Terms of Service
 lastUpdated: 2026-09-15
-description: Neodyland提供サービスに関わる基本の利用規約です。
+description: The basic terms of service applicable to the services provided by Neodyland.
 ---
 
-Neodylandのサービスを利用していただく際に、それぞれの個別のサービスからリンクされているように、追加で必ず守る必要がある規約です。
+These are additional terms that you must comply with when using Neodyland's services, as linked from each individual service.
 
-## 適用
+## Application
 
-本規約は任意団体 Neodyland (以下 Neodyland または当組織と称する)及び Neodyland が提供するサービスのユーザー (以下利用者) との間に適用される規約です。それぞれ個別のサービスに個別の利用規約が存在する場合、当規約とその個別の利用規約(以下個別規約)の両方に同意していただく必要があります。
+These terms apply between the voluntary organization Neodyland (hereinafter referred to as "Neodyland" or "our organization") and the users of the services provided by Neodyland (hereinafter "users"). Where separate terms of service exist for an individual service, you must agree to both these terms and those separate terms (hereinafter "individual terms").
 
-本規約および個別規約は当組織と利用者との間の一切の関係に適用されます。
+These terms and the individual terms apply to all relationships between our organization and users.
 
-## 利用登録
+## Registration
 
-利用者は、個別規約に記された方法に基づき当組織のサービスに利用登録をすることができるものとします。
+Users may register for our organization's services in accordance with the method described in the individual terms.
 
-## 禁止事項
+## Prohibited Acts
 
-利用者は、当組織のサービスを利用するにあたり、以下に定める行動をした場合に、禁止事項に抵触したとみなされます。
+A user shall be deemed to have violated these prohibitions if, in using our organization's services, the user has engaged in any of the acts set out below.
 
-1. 利用者が日本国の法律、法令または日本国における公序良俗に違反した。
-2. 利用者が過去に当組織のサービスにて利用資格の剥奪をされた。
-3. 利用者が当組織に虚偽の情報を提出した。
-4. 利用者が過去・現在を問わず反社会的勢力の一部である・あった、または協力関係にある・あった。
-5. 利用者が当組織のサービス提供に対する妨害行為を行った。
-6. 利用者が当組織の他の利用者の個人情報等を収集または蓄積した。
-7. 利用者が当組織の他の利用者またはその他第三者に不利益、損害または不快感を与えた。
-8. 利用者が当組織のサービスの利用によって得られた情報を商業的に利用した、利用するのを手伝った。
-9. 利用者が当組織の許諾していない方法でサービス内で営業活動を行った。
-10. 利用者が当組織や関連組織の商標・ロゴマークなどを風評を下げる目的で利用した。
-11. 利用者が当組織のサービス上で出会い行為を行った。
-12. 利用者が当組織のサービス上でマネーロンダリングを試みた、支払いの不履行をした。
-13. 利用者が当組織からの連絡に対し長時間返答を行わなかった。
-14. 利用者が未成年であり、保護者の同意なく当組織のサービスを利用した。
-    利用者が禁止事項に抵触したことが発覚した場合、理由を問わず、当組織は利用者の当組織のサービスに対する利用資格を剥奪する権利を持ちます。
+1. The user has violated the laws or regulations of Japan.
+2. The user has previously had their eligibility to use our organization's services revoked.
+3. The user has submitted false information to our organization.
+4. The user is or has been, whether in the past or at present, part of a criminal organization, or is or has been in a cooperative relationship with one.
+5. The user has engaged in acts that interfere with our organization's provision of services.
+6. The user has collected or accumulated personal information or similar data of other users of our organization.
+7. The user has caused disadvantage, damage, or discomfort to other users of our organization or to any third party.
+8. The user has made commercial use of, or assisted in the commercial use of, information obtained through the use of our organization's services.
+9. The user has conducted business activities within the services by a method not permitted by our organization.
+10. The user has used the trademarks, logos, or similar marks of our organization or related organizations for the purpose of damaging their reputation.
+11. The user has engaged in solicitation for personal encounters on our organization's services.
+12. The user has attempted money laundering on our organization's services, or has defaulted on a payment.
+13. The user has failed to respond to communications from our organization for an extended period.
+14. The user is a minor and has used our organization's services without the consent of a guardian.
+    If it comes to light that a user has violated these prohibitions, our organization has the right to revoke that user's eligibility to use our organization's services, regardless of the reason.
 
-## サービスの提供の停止等
+## Suspension of the Provision of Services
 
-当組織は、以下のいずれかの事由があると判断した場合、利用者に事前に通知することなく、当組織のサービスの全部または一部の提供を停止または中断することができるものとします。
+Our organization may suspend or interrupt the provision of all or part of its services without prior notice to users where it determines that any of the following applies.
 
-1. 当組織のサービス提供に関わるインフラクチャーに、重大な脆弱性などの発見による緊急の保守作業が必要となった場合。
-2. 地震、落雷、火災、停電、紛争、戦争、特殊軍事作戦または天災などの不可抗力により、当該サービスの継続ができなくなった場合。
-3. その他、当組織が緊急の理由によりサービスの提供を一時的に停止する必要があると判断した場合。
-   当組織は、当組織のサービスの提供の停止または中断により、利用者または第三者が被った損害について、一切の責任を負わないものとします。
+1. Where urgent maintenance work on the infrastructure involved in our organization's provision of services becomes necessary due to the discovery of a serious vulnerability or similar issue.
+2. Where the service can no longer be continued due to force majeure such as an earthquake, lightning, fire, power outage, conflict, war, special military operation, or natural disaster.
+3. Where our organization otherwise determines that it is necessary to temporarily suspend the provision of services for urgent reasons.
+   Our organization shall bear no liability whatsoever for any damage incurred by users or third parties as a result of the suspension or interruption of the provision of its services.
 
-## 保証の否認および免責事項
+## Disclaimer of Warranties and Limitation of Liability
 
-当組織は、当組織のサービスに事実上または法律上の瑕疵（安全性、信頼性、正確性、完全性、有効性、特定の目的への適合性、セキュリティなどに関する欠陥、エラー、バグ、権利侵害などを含みます。）がないことを明示的にも黙示的にも保証しておりません。
+Our organization makes no warranty, either express or implied, that its services are free from defects in fact or in law (including defects, errors, bugs, infringements of rights, and the like relating to safety, reliability, accuracy, completeness, validity, fitness for a particular purpose, security, and so on).
 
-当組織は、当組織のサービスに起因して利用者に生じた損害について、当組織の故意または重大な過失を除き、一切の責任を負わないものとします。
+Our organization shall bear no liability whatsoever for damage incurred by users arising from its services, except in cases of willful misconduct or gross negligence on the part of our organization.
 
-当組織の当組織のサービスにおいて利用者とその他の利用者または第三者との間において紛争が生じた場合、利用者は自己の費用と責任においてこれを解決するものとします。
+If a dispute arises between a user and another user or a third party in connection with our organization's services, the user shall resolve it at their own cost and responsibility.
 
-利用者は、当組織のサービスが全てベストエフォートの提供で行われており、可用性や持続性などに対する保証がないことを了承するものとします。
+Users acknowledge that all of our organization's services are provided on a best-effort basis and that no guarantee is given as to availability, continuity, or the like.
 
-利用者はその他個別規約に記される免責事項に同意する必要があります。
+Users must also agree to the other disclaimers set out in the individual terms.
 
-## サービス提供内容の変更等
+## Changes to the Content of Services
 
-当組織は、本規約および個別規約の定める緊急事項があった場合に当組織のサービスの内容を即座に変更または停止、当組織の内部調査によりサービスの変更または停止を決定した場合に利用者に通知した上で合理的な猶予をおいて変更または停止できるものとします。
+Our organization may immediately change or suspend the content of its services where an urgent matter provided for in these terms or the individual terms arises, and, where it decides to change or suspend a service as a result of its own internal review, may change or suspend it after notifying users and allowing a reasonable grace period.
 
-## 規約の変更
+## Changes to These Terms
 
-当組織は、必要と判断した場合に、個別規約に記されている場合はその方法に基づき、記されていない場合は https://docs.neody.land/news に記載することにより個別規約を変更することができることとします。 同様に本規約は https://docs.neody.land/news に記載することで変更できることとします。
+Our organization may change the individual terms when it deems it necessary: in accordance with the method described in the individual terms where such a method is described, or, where no such method is described, by posting notice at https://docs.neody.land/news. Likewise, these terms may be changed by posting notice at https://docs.neody.land/news.
 
-## 通知または連絡、利用登録の変更、抹消
+## Notices and Communications; Change and Deletion of Registration
 
-利用者と当組織との間の通知または連絡は、個別規約に記されている場合はその方法、個別規約が存在しない場合はユーザーから当組織への通知は [support@neody.land](mailto:support@neody.land) または [Neodyland Discord コミュニティ](https://discord.com/invite/cyFHD79aw3)、当組織からユーザーへの通知は [Neodyland Discord コミュニティ](https://discord.com/invite/cyFHD79aw3) によって行うものとします。
+Notices or communications between users and our organization shall be made by the method described in the individual terms where such a method is described. Where no individual terms exist, notices from users to our organization shall be made via [support@neody.land](mailto:support@neody.land) or the [Neodyland Discord community](https://discord.com/invite/cyFHD79aw3), and notices from our organization to users shall be made via the [Neodyland Discord community](https://discord.com/invite/cyFHD79aw3).
 
-利用者はその通知方法により、利用登録の変更またはサービスから退会、利用登録の抹消をできるものとします。
+Using those notification methods, users may change their registration, withdraw from a service, or delete their registration.
 
-## 権利義務の譲渡の禁止
+## Prohibition of Assignment of Rights and Obligations
 
-利用者は、当組織の書面による事前の承諾なく、利用契約上の地位または本規約または個別規約に基づく権利もしくは義務を第三者に譲渡し、または担保に供することはできません。
+Users may not assign to a third party, or offer as security, their status under the usage agreement or any rights or obligations under these terms or the individual terms, without the prior written consent of our organization.
 
-利用者は、当組織のサービスの利用にあたって、自己の責任においてクレデンシャルを管理するものとします。
+Users shall manage their credentials at their own responsibility when using our organization's services.
 
-## 準拠法・裁判管轄
+## Governing Law and Jurisdiction
 
-本規約および個別規約の解釈にあたっては、日本法を準拠法とします。
+These terms and the individual terms shall be interpreted in accordance with Japanese law as the governing law.
 
-当組織のサービスに関して紛争が生じた場合には、当組織の責任者所在地を管轄する裁判所を専属的合意管轄とします。
+In the event of a dispute concerning our organization's services, the court having jurisdiction over the location of our organization's responsible officer shall be the exclusive agreed court of jurisdiction.

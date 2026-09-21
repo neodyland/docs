@@ -1,79 +1,79 @@
 ---
-title: Neodyland 基本プライバシーポリシー
+title: Neodyland Basic Privacy Policy
 lastUpdated: 2026-09-15
-description: Neodyland提供サービスに関わる基本のプライバシーポリシーです。
+description: The basic privacy policy applicable to the services provided by Neodyland.
 ---
 
-Neodyland のサービスを利用していただく際に、それぞれの個別のサービスからリンクされているように、追加で掲示されるプライバシーポリシーです。
+This is an additional privacy policy that applies when you use Neodyland's services, as linked from each individual service.
 
-## 個人情報の利用目的
+## Purpose of Use of Personal Information
 
-当組織において、個人情報は、利用者が利用するサービスの提供および、サービスの提供に伴う連絡、案内、サービスの改善、新サービスの開発、法令による要請のために利用します。
+Our organization uses personal information in order to provide the services used by the user, as well as for communications and announcements accompanying the provision of those services, the improvement of services, the development of new services, and compliance with requirements under laws and regulations.
 
-## 収集する個人情報について
+## Personal Information We Collect
 
-当組織のにおいて、当組織のサービスで別途明示的に述べない場合、当組織のサービスが収集する可能性のある個人情報は以下のとおりです。
+Unless otherwise expressly stated by the relevant service of our organization, the personal information that our organization's services may collect is as follows.
 
-1. 当プライバシーポリシーの下方に記載されている外部提携先が収集する個人情報
-2. 法令上、またはサービスのセキュリティ保全上の要請に応えるために収集する必要がある個人情報
-3. 利用者による利用登録の際に明示的に利用者から入力フォームを通じて入力される個人情報
+1. Personal information collected by the external partners listed later in this privacy policy
+2. Personal information that must be collected in order to meet requirements under laws and regulations, or requirements for maintaining the security of the services
+3. Personal information explicitly entered by the user through an input form at the time of registration
 
-## 個人情報の第三者への開示・提供の禁止
+## Prohibition of Disclosure or Provision of Personal Information to Third Parties
 
-当組織のサービスにおいて、利用者の個人情報を原則第三者に開示・提供することはありません。ただし、以下の場合はこの限りではありません。
+As a general rule, our organization does not disclose or provide users' personal information to third parties in its services. However, this does not apply in the following cases.
 
-1. 利用者の個別の同意がある場合
-2. 法令に基づき開示することが必要である場合
-3. 人の生命、身体または財産の保護のために必要である場合であって、利用者の同意を得ることが困難である場合
+1. Where the individual consent of the user has been obtained
+2. Where disclosure is required under laws and regulations
+3. Where disclosure is necessary to protect the life, body, or property of a person and it is difficult to obtain the user's consent
 
-## 個人情報の開示・訂正・削除
+## Disclosure, Correction, and Deletion of Personal Information
 
-利用者がご自身の個人情報の開示・訂正・削除を希望される場合に、当組織は、本人であることを確認した上で、合理的な期間内に対応します。
+If a user wishes to have their own personal information disclosed, corrected, or deleted, our organization will respond within a reasonable period after verifying the identity of the person concerned.
 
-## 個人情報の管理
+## Management of Personal Information
 
-当組織は、利用者の個人情報を正確かつ最新の状態に保ち、個人情報への不正アクセス、紛失、破損、改ざん、漏洩などを防止するため、合理的なセキュリティ保全を行い、個人情報の厳重な管理を行います。
+Our organization keeps users' personal information accurate and up to date, and implements reasonable security measures and strict management of personal information in order to prevent unauthorized access to, loss of, damage to, alteration of, or leakage of personal information.
 
-## お問い合わせ先
+## Contact
 
-個人情報の取扱に関するお問い合わせは、 [support@neody.land](mailto:support@neody.land) または [Neodyland Discord コミュニティ](https://discord.com/invite/cyFHD79aw3) にて受け付けております。
+Inquiries regarding the handling of personal information are accepted at [support@neody.land](mailto:support@neody.land) or in the [Neodyland Discord community](https://discord.com/invite/cyFHD79aw3).
 
-## プライバシーポリシーの変更手続き
+## Procedure for Changes to This Privacy Policy
 
-当組織は、本プライバシーポリシーを変更する場合、プライバシーポリシー変更の旨を https://docs.neody.land/news に掲示することにより、利用者に通知します。個別プライバシーポリシーについては、個別サービスの規定する方法により変更を通知します。
+When our organization changes this privacy policy, it will notify users by posting notice of the change at https://docs.neody.land/news. Changes to individual privacy policies will be notified by the method prescribed by the individual service.
 
-## Cookie について
+## About Cookies
 
-当組織では、一部のサービスで Cookie を使用しています。
+Our organization uses cookies in some of its services.
 
-利用者は、ブラウザの設定により Cookie の受け取りを拒否することができますが、 Cookie の受け取りを拒否した場合、一部のサービスが利用できない場合があります。
+Users may refuse to accept cookies through their browser settings; however, if you refuse to accept cookies, some services may become unavailable.
 
-## Google Analytics について
+## About Google Analytics
 
-当組織では、一部のサービスにおけるトラフィック解析に Google Analytics を利用しています。
+Our organization uses Google Analytics for traffic analysis in some of its services.
 
-Google Analytics は、 Google LLC. の提供する Cookie などを利用してウェブサイト利用状況を分析するサービスであり、 Google Analytics により収集された情報は、 Google Analytics のプライバシーポリシーに基づいて管理されます。
+Google Analytics is a service provided by Google LLC. that analyzes website usage using cookies and similar technologies, and information collected by Google Analytics is managed in accordance with the Google Analytics privacy policy.
 
-Google Analytics の利用規約については、 Google Analytics のサービス利用規約をご確認ください。
+For the terms governing Google Analytics, please see the Google Analytics terms of service.
 
-## Improve Digital Yield について
+## About Improve Digital Yield
 
-当組織では、一部サービスにおける広告表示に Improve Digital Yield を利用しています。
+Our organization uses Improve Digital Yield to display advertisements in some of its services.
 
-Improve Digital Yield は、 Azerion Group N.V. の Cookie などを利用して提供される広告配信サービスであり、 Improve Digital Yield により収集された情報は、 Improve Digital Yield のプライバシーポリシーに基づいて管理されます。
+Improve Digital Yield is an ad delivery service provided using cookies and similar technologies of Azerion Group N.V., and information collected by Improve Digital Yield is managed in accordance with the Improve Digital Yield privacy policy.
 
-Improve Digital Yield の利用規約については、 Improve Digital Yield のサービス利用規約をご確認ください。
+For the terms governing Improve Digital Yield, please see the Improve Digital Yield terms of service.
 
-## Stripe について
+## About Stripe
 
-当組織では、一部サービスにおける利用者との金銭を伴う契約の管理に Stripe を利用しています。
+Our organization uses Stripe to manage contracts involving monetary payments with users in some of its services.
 
-Stripe により収集された情報は、 Stripe のプライバシーポリシーに基づいて管理されます。
+Information collected by Stripe is managed in accordance with the Stripe privacy policy.
 
-Stripe の利用規約については、 Stripe のサービス利用規約をご確認ください。
+For the terms governing Stripe, please see the Stripe terms of service.
 
-## その他個別サービスのプライバシーポリシーについて
+## About the Privacy Policies of Other Individual Services
 
-当組織の提供する個別サービスにおいては個別にプライバシーポリシーが設定されている場合があります。
+Individual services provided by our organization may have their own separate privacy policies.
 
-個別のプライバシーポリシーについては、個別サービスのプライバシーポリシーをご確認ください。
+For an individual privacy policy, please refer to the privacy policy of the relevant service.
