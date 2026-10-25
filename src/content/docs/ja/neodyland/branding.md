@@ -8,7 +8,7 @@ Neodyland は複数のサービスを保有する組織です。このページ�
 ## [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en) で配布されるロゴ
 CC-BY 4.0 のテキストは https://creativecommons.org/licenses/by/4.0/legalcode.txt から閲覧することができます。
 
-#### Neodyland ロゴ
+### Neodyland ロゴ
 帰属を示す際には以下のテキストを用いることを推奨します。
 ```
 ©2021- Neodyland. https://neody.land/ CC-BY 4.0 ライセンスの下で公開されています。
