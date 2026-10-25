@@ -8,7 +8,7 @@ Neodyland is a organization with multiple services. On this page, we explain how
 ## Icons distributed under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en)
 CC-BY 4.0 full license text can viewed under https://creativecommons.org/licenses/by/4.0/legalcode.txt
 
-#### Neodyland logos
+### Neodyland logos
 We recommend to use the following text to show attribution
 ```
 ©2021- Neodyland. https://neody.land/ Licensed under CC-BY 4.0
