@@ -8,12 +8,13 @@
         "preview": "astro preview",
         "astro": "astro",
         "format": "oxfmt",
-        "start": "serve ./dist"
+        "start": "serve ./dist",
+        "generate-license": "node license.ts && oxfmt"
     },
     "dependencies": {
-        "@astrojs/starlight": "^0.42.0",
-        "astro": "^7.3.2",
-        "sharp": "^0.35.4"
+        "@astrojs/starlight": "^0.42.7",
+        "astro": "^7.4.2",
+        "sharp": "^0.35.5"
     },
     "devDependencies": {
         "oxfmt": "^0.67.0",

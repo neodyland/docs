@@ -1,0 +1,9 @@
+[
+    ["../miq-web", "MakeItAQuote", "https://miq.moe/"],
+    ["../artifacter-web", "Artifacter", "https://artifacter.neody.land/"],
+    ["../neody.land", "Neodyland", "https://neody.land/"],
+    ["../tts-web", "TTS", "https://tts.neody.land/"],
+    ["../miq-subscription/client", "MakeItAQuote subscription", "https://subscriber.miq.moe/"],
+    ["../neody-app", "Neody networks", "https://neody.ad.jp/"],
+    ["./", "Neody docs", "https://docs.neody.land/"]
+]
