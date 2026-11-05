@@ -18,25 +18,25 @@ CC-BY 4.0 のテキストは https://creativecommons.org/licenses/by/4.0/legalco
 ```
 
 Sample(png)
-![Neodyland sample](../../../../assets/branding-assets/sample.png)
+![Neodyland sample](/branding-assets/sample.png)
 
 Full dark logo(png)
-![Neodyland full dark logo](../../../../assets/branding-assets/full-dark.png)
+![Neodyland full dark logo](/branding-assets/full-dark.png)
 
 Full light logo(png)
-![Neodyland full light logo](../../../../assets/branding-assets/full-light.png)
+![Neodyland full light logo](/branding-assets/full-light.png)
 
 Transparent dark logo simple(png)
-![Neodyland full dark logo simple](../../../../assets/branding-assets/transparent-dark.png)
+![Neodyland full dark logo simple](/branding-assets/transparent-dark.png)
 
 Transparent light logo simple(png)
-![Neodyland full light logo simple](../../../../assets/branding-assets/transparent-light.png)
+![Neodyland full light logo simple](/branding-assets/transparent-light.png)
 
 Transparent dark logo with text(png)
-![Transparent dark logo with text](../../../../assets/branding-assets/transparent-dark-text.png)
+![Transparent dark logo with text](/branding-assets/transparent-dark-text.png)
 
 Transparent light logo with text(png)
-![Transparent light logo with text](../../../../assets/branding-assets/transparent-light-text.png)
+![Transparent light logo with text](/branding-assets/transparent-light-text.png)
 
 ### MakeItAQuote ロゴ
 
@@ -49,4 +49,4 @@ MakeItAQuote は Neodylandが2023年より提供するサービスです。
 ```
 
 MakeItAQuote full(png)
-![MakeItAQuote full](../../../../assets/branding-assets/miq-full.png)
+![MakeItAQuote full](/branding-assets/miq-full.png)
