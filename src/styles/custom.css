@@ -1,3 +1,10 @@
+@import "@fontsource/ibm-plex-sans-jp/400.css";
+@import "@fontsource/ibm-plex-sans-jp/700.css";
+
+:root {
+    --sl-font: "IBM Plex Sans JP", sans-serif;
+}
+
 :root {
     --sl-color-accent-low: oklch(30% 0.1 186.61);
     --sl-color-accent: oklch(85% 0.143 186.61);
@@ -25,4 +32,25 @@
     --sl-color-gray-6: oklch(93% 0.003 285.885);
     --sl-color-gray-7: oklch(98% 0.003 247.858);
     --sl-color-black: oklch(100% 0 0);
+}
+
+.sl-markdown-content {
+    line-break: strict;
+    word-break: auto-phrase;
+    overflow-wrap: break-word;
+    text-wrap: pretty;
+}
+
+.sl-markdown-content :is(h1, h2, h3, h4, h5, h6) {
+    text-wrap: balance;
+    line-break: strict;
+}
+
+.sl-markdown-content :is(code, pre, a) {
+    overflow-wrap: anywhere;
+}
+
+.sl-markdown-content {
+    text-autospace: normal;
+    text-spacing-trim: trim-start;
 }
