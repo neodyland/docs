@@ -7,12 +7,6 @@ Neodyland runs some world wide web crawler with the following useragent:
 ```
 Neodybot/0.1 (+https://docs.neody.land/en/dev/fair-crawler)
 ```
-And mainly(not always but 90%+) via the following IP ranges:
-```
-43.229.16.0/23
-2402:2f60::/32
-```
-(Both are AS152873 NEODY-NET)
 
 To block/slowdown our crawler do one of the following:
 1. Block Neodybot on /robots.txt
