@@ -12,7 +12,7 @@ And mainly(not always but 90%+) via the following IP ranges:
 43.229.16.0/23
 2402:2f60::/32
 ```
-(Both is AS152873 NEODY-NET)
+(Both are AS152873 NEODY-NET)
 
 To block/slowdown our crawler do one of the following:
 1. Block Neodybot on /robots.txt
