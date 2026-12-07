@@ -15,4 +15,6 @@ To block/slowdown our crawler do one of the following:
 
 We respect your server's ratelimit/capacity/robots.txt.
 
-robots.txt is processed the same way google does.
+robots.txt is processed the same way google does. We first look at Neodybot matches and if not, we look at Googlebot
+
+We also look at GPTbot, and if it's blocked, we set contents-signal param ai-input and ai-train to false
